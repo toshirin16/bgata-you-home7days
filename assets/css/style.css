@@ -1,7 +1,7 @@
 
 :root{
-  --bg:#FFF5F8;
-  --bg-soft:#FDEEF3;
+  --bg:#FFF7E1;
+  --bg-soft:#FCF0D2;
   --bg-green-tint:#FAFDF7;
   --green-deep:#0DAE7C;
   --green-deep2:#17805C;
@@ -10,7 +10,7 @@
   --green-pale:#E7F7EF;
   --orange:#F0964A;
   --orange-soft:#F8E7D2;
-  --beige:#FDEFF3;
+  --beige:#FCF0D2;
   --pink:#EC9DB4;
   --pink-soft:#FDE6ED;
   --blue:#5B92B5;
@@ -20,7 +20,7 @@
   --text-soft:#2E2E2A;
   --white:#FFFFFF;
   --line:#E3DFD2;
-  --shadow: 0 8px 30px rgba(214,110,145,0.09);
+  --shadow: 0 8px 30px rgba(190,150,70,0.12);
   --radius: 20px;
   --serif-jp:'Zen Maru Gothic', sans-serif;
   --sans-jp:'Noto Sans JP', sans-serif;
@@ -30,12 +30,12 @@ html{scroll-behavior:smooth;}
 body{
   font-family:var(--sans-jp);
   color:var(--text);
-  /* ほんのりピンクの地に、大小の水玉をまばらに散らした背景（スクロールで固定） */
+  /* ほんのりバニラクリーム色の地に、大小の水玉をまばらに散らした背景（スクロールで固定） */
   background-color:var(--bg);
   background-image:
-    radial-gradient(circle, rgba(238,130,164,0.16) 0 10px, transparent 11px),
-    radial-gradient(circle, rgba(238,130,164,0.15) 0 5px, transparent 6px),
-    radial-gradient(circle, rgba(238,130,164,0.13) 0 2.5px, transparent 3.5px);
+    radial-gradient(circle, rgba(238,185,100,0.17) 0 10px, transparent 11px),
+    radial-gradient(circle, rgba(238,185,100,0.16) 0 5px, transparent 6px),
+    radial-gradient(circle, rgba(238,185,100,0.14) 0 2.5px, transparent 3.5px);
   background-size:360px 360px, 250px 250px, 180px 180px;
   background-position:40px 30px, 190px 150px, 110px 240px;
   background-attachment:fixed;
@@ -142,9 +142,9 @@ nav.main-nav a.active{background:#fff; color:var(--header-bg); text-shadow:none;
 .page-section{padding:96px 0;}
 @media (max-width:640px){.page-section{padding:64px 0;}}
 /* セクション帯は透明にして、body のドット付きピンク地を全面に見せる */
-.section-soft{background:rgba(255,205,224,0.14);}
+.section-soft{background:rgba(255,222,150,0.16);}
 .section-green{background:transparent;}
-.section-beige{background:rgba(255,222,234,0.22);}
+.section-beige{background:rgba(255,228,160,0.24);}
 .eyebrow{
   display:inline-flex; align-items:center; gap:8px; font-size:0.82rem; font-weight:700;
   color:var(--green-mid); letter-spacing:0.12em; margin-bottom:16px;
@@ -180,7 +180,7 @@ p.section-lead{color:var(--text-soft); font-size:1.02rem; max-width:640px; margi
   position:relative; padding:64px 0 100px;
   background:
     radial-gradient(circle at 82% 8%, rgba(226,139,63,0.10), transparent 40%),
-    radial-gradient(circle at 10% 90%, rgba(255,150,190,0.12), transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(255,200,110,0.14), transparent 45%),
     transparent;
   overflow:hidden;
 }
