@@ -1,7 +1,7 @@
 
 :root{
-  --bg:#FFF7E1;
-  --bg-soft:#FCF0D2;
+  --bg:#FFFCF3;
+  --bg-soft:#FEF7E6;
   --bg-green-tint:#FAFDF7;
   --green-deep:#0DAE7C;
   --green-deep2:#17805C;
@@ -10,9 +10,9 @@
   --green-pale:#E7F7EF;
   --orange:#F0964A;
   --orange-soft:#F8E7D2;
-  --beige:#FCF0D2;
+  --beige:#FEF7E6;
   --pink:#EBB563;
-  --pink-soft:#FCEBC8;
+  --pink-soft:#FDF0D6;
   --blue:#5B92B5;
   --blue-soft:#E3EDF3;
   --header-bg:#2477B8;
@@ -33,9 +33,9 @@ body{
   /* ほんのりバニラクリーム色の地に、大小の水玉をまばらに散らした背景（スクロールで固定） */
   background-color:var(--bg);
   background-image:
-    radial-gradient(circle, rgba(238,185,100,0.17) 0 10px, transparent 11px),
-    radial-gradient(circle, rgba(238,185,100,0.16) 0 5px, transparent 6px),
-    radial-gradient(circle, rgba(238,185,100,0.14) 0 2.5px, transparent 3.5px);
+    radial-gradient(circle, rgba(238,185,100,0.11) 0 10px, transparent 11px),
+    radial-gradient(circle, rgba(238,185,100,0.10) 0 5px, transparent 6px),
+    radial-gradient(circle, rgba(238,185,100,0.09) 0 2.5px, transparent 3.5px);
   background-size:360px 360px, 250px 250px, 180px 180px;
   background-position:40px 30px, 190px 150px, 110px 240px;
   background-attachment:fixed;
@@ -142,9 +142,9 @@ nav.main-nav a.active{background:#fff; color:var(--header-bg); text-shadow:none;
 .page-section{padding:96px 0;}
 @media (max-width:640px){.page-section{padding:64px 0;}}
 /* セクション帯は透明にして、body のドット付きピンク地を全面に見せる */
-.section-soft{background:rgba(255,222,150,0.16);}
+.section-soft{background:rgba(255,226,160,0.10);}
 .section-green{background:transparent;}
-.section-beige{background:rgba(255,228,160,0.24);}
+.section-beige{background:rgba(255,230,170,0.15);}
 .eyebrow{
   display:inline-flex; align-items:center; gap:8px; font-size:0.82rem; font-weight:700;
   color:var(--green-mid); letter-spacing:0.12em; margin-bottom:16px;
